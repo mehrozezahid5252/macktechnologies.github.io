@@ -700,3 +700,11 @@ h3 { font-size: 1.25rem; line-height: 1.3; font-weight: 700; }
 @media (max-width: 600px) { .platforms { padding: 20px 0; } .platform-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; justify-items: start; } .platform-list li { font-size: 1rem; } }
 /* Hide the mouse scroll cue on smaller laptop heights so it never sits on the stats */
 @media (max-height: 820px) { .scroll-cue { display: none; } }
+
+/* Header: no scroll effects at all. Plain white bar, thin rule, logo fixed size, transparent logo blends with the theme */
+.site-header, .site-header.is-scrolled { background: #ffffff; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; border-bottom: 1px solid #e0e0e0; transition: none; }
+.site-header .wrap, .site-header.is-scrolled .wrap { min-height: 72px; transition: none; }
+.logo img, .site-header.is-scrolled .logo img { height: 54px; width: auto; mix-blend-mode: normal; background: transparent; box-shadow: none; transition: none; }
+@media (max-width: 600px) { .logo img, .site-header.is-scrolled .logo img { height: 44px; } }
+/* Platforms row removed: thin divider between the hero and the black statistic section */
+.threat { border-top: 1px solid #2a2a2a; }
